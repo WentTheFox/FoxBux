@@ -21,7 +21,10 @@ The reference behaviour:
 			6. Pressing credit limit opens an identical `number-input` panel, except the CREDIT / BALANCE buttons are missing
 		- Pressing the rounded rectangle with the credit card icon opens an "Accont icon" screen with its own done button, a larger verion of the square under the title with the icon and background color, and two tabs: Icon, Color
 		    1. The icon tab is a list of unlabelled, uncategorized icons for various thuings, currencies, activites, places, etc. in arbitrary order
-		    2. The color tab lists roughly 36x5+2 color swatches in semi-random order with rough hue and darkness grouping, some that make the icon in front of it completely illegible, or hard t oread, the default yellow color included
+		    2. The color tab lists roughly 36x5+2 color swatches in semi-random order with rough hue and darkness grouping, some that make the icon in front of it completely illegible, or hard to read, the default yellow color included
+	2. The secreen displays to tabs:
+	    - The first thab is Accounts, which shows a left-aligned Accounts heading with a sum of all accounts right-aligned, grey at 0, red if negative, green if positive (no sign) in `currency-format` folllowed by a group of various account type headings and account names/balances
+	        1. Headings: Accounts (presumably combines regular and debt), Savings, Archicve (a collapsed section)
 - At the top of the left sidebar is the name of the app, its icon, and when it made the last cloud backup, indicated by a cloud icon and "Today, HH:MM" for a recent backup
 - Below that is a divider, followed by thse menu items: Profile, Settings, Data, Rate us, Support, About
 - Profile opens the Profile menu showing:
